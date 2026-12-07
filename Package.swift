@@ -10,7 +10,7 @@ let package = Package(
             targets: ["NativeAudioPlayerPlugin"])
     ],
     dependencies: [
-        .package(name: "capacitor", path: "example/node_modules/@capacitor/ios")
+        .package(url: "https://github.com/ionic-team/capacitor.git", from: "9.0.0")
     ],
     targets: [
         .target(

@@ -32,6 +32,13 @@ android {
             proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
         }
     }
+    lint {
+        // Lint attributes this warning to capacitor.build.gradle as well, at the
+        // line in this file, and its SARIF reporter crashes on a line that the
+        // shorter file does not have. Resource shrinking stays off as in the
+        // Capacitor template, since splash-screen looks its drawable up by name.
+        disable 'NotShrinkingResources'
+    }
 }
 
 dependencies {
