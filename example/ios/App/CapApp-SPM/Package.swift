@@ -11,7 +11,7 @@ let package = Package(
             targets: ["CapApp-SPM"])
     ],
     dependencies: [
-        .package(name: "capacitor", path: "../../../node_modules/@capacitor/ios"),
+        .package(name: "capacitor-ios", path: "symlinks/capacitor-ios"),
         .package(name: "CapacitorFilesystem", path: "../../../node_modules/@capacitor/filesystem"),
         .package(name: "CapacitorSplashScreen", path: "../../../node_modules/@capacitor/splash-screen"),
         .package(name: "SmartcompanionNativeAudioPlayer", path: "../../../..")
@@ -20,7 +20,7 @@ let package = Package(
         .target(
             name: "CapApp-SPM",
             dependencies: [
-                .product(name: "Capacitor", package: "capacitor"),
+                .product(name: "Capacitor", package: "capacitor-ios"),
                 .product(name: "CapacitorFilesystem", package: "CapacitorFilesystem"),
                 .product(name: "CapacitorSplashScreen", package: "CapacitorSplashScreen"),
                 .product(name: "SmartcompanionNativeAudioPlayer", package: "SmartcompanionNativeAudioPlayer")
