@@ -1,4 +1,4 @@
-# CLAUDE.md
+# AGENTS.md
 
 Capacitor plugin for native audio playback. TypeScript API in `src/`, Swift in `ios/Sources/`, Java in `android/src/main/`, and a real Capacitor app in `example/` used for end-to-end tests.
 
