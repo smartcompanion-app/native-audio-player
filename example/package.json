@@ -20,25 +20,25 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@capacitor/android": "^9.1.1",
+    "@capacitor/android": "^9.2.1",
     "@capacitor/core": "^9.1.1",
     "@capacitor/filesystem": "^9.0.0",
-    "@capacitor/ios": "^9.1.1",
-    "@capacitor/splash-screen": "^9.0.2",
+    "@capacitor/ios": "^9.2.1",
+    "@capacitor/splash-screen": "^9.0.3",
     "@smartcompanion/native-audio-player": "file:.."
   },
   "devDependencies": {
-    "@capacitor/cli": "^9.1.1",
+    "@capacitor/cli": "^9.2.1",
     "@wdio/appium-service": "^10.2.0",
     "@wdio/cli": "^10.2.0",
     "@wdio/globals": "^10.2.0",
     "@wdio/local-runner": "^10.2.0",
     "@wdio/mocha-framework": "^10.2.0",
     "@wdio/spec-reporter": "^10.2.0",
-    "appium": "^4.0.2",
-    "appium-uiautomator2-driver": "^10.4.1",
-    "appium-xcuitest-driver": "^13.8.1",
-    "vite": "^8.4.0",
+    "appium": "^4.1.0",
+    "appium-uiautomator2-driver": "^10.13.0",
+    "appium-xcuitest-driver": "^13.16.1",
+    "vite": "^8.4.6",
     "webdriverio": "^10.0.2"
   },
   "author": "SmartCompanion <hello@smartcompanion.app>",
