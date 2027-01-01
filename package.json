@@ -91,7 +91,7 @@
     "prettier": "^3.10.1",
     "prettier-plugin-java": "^2.12.0",
     "rimraf": "^6.1.4",
-    "rollup": "^4.68.9",
+    "rollup": "^5.2.1",
     "swiftlint": "^2.0.0",
     "typescript": "^5.9.3",
     "vitest": "^5.1.2"
